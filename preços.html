@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Preços dos Livros</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #b589fc;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #37154e;
+            margin-bottom: 30px;
+        }
+
+        .grid {
+            max-width: 1100px;
+            margin: auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            text-align: center;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: scale(1.03);
+            box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+        }
+
+        .card img {
+            width: 100%;
+            height: 330px;
+            object-fit: cover;
+            border-radius: 8px;
+            margin-bottom: 15px;
+        }
+
+        .titulo {
+            font-size: 20px;
+            font-weight: bold;
+            margin-bottom: 8px;
+        }
+
+        .preco {
+            font-size: 22px;
+            font-weight: bold;
+            color: #2e7d32;
+            margin-top: 10px;
+        }
+
+        .tema {
+            font-size: 14px;
+            color: #803dad;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Preços dos Livros</h1>
+
+    <div class="grid">
+
+        <div class="card">
+            <img src="agnt.jpg" alt="A Garota no Trem">
+            <div class="titulo">A Garota no Trem</div>
+            <div class="tema">Suspense</div>
+            <div class="preco">R$ 42,90</div>
+        </div>
+
+        <div class="card">
+            <img src="oilu.jpg" alt="O Iluminado">
+            <div class="titulo">O Iluminado</div>
+            <div class="tema">Suspense / Terror</div>
+            <div class="preco">R$ 45,50</div>
+        </div>
+
+        <div class="card">
+            <img src="domcas.jpg" alt="Dom Casmurro">
+            <div class="titulo">Dom Casmurro</div>
+            <div class="tema">Romance</div>
+            <div class="preco">R$ 52,00</div>
+        </div>
+
+        <div class="card">
+            <img src="acédestrelas.jpg" alt="A Culpa é das Estrelas">
+            <div class="titulo">A Culpa é das Estrelas</div>
+            <div class="tema">Romance</div>
+            <div class="preco">R$ 43,90</div>
+        </div>
+
+        <div class="card">
+            <img src="itcoisa.jpg" alt="It A Coisa">
+            <div class="titulo">It: A Coisa</div>
+            <div class="tema">Terror</div>
+            <div class="preco">R$ 65,90</div>
+        </div>
+
+        <div class="card">
+            <img src="dracula.jpg" alt="Drácula">
+            <div class="titulo">Drácula</div>
+            <div class="tema">Terror</div>
+            <div class="preco">R$ 63,00</div>
+        </div>
+
+        <div class="card">
+            <img src="https://m.media-amazon.com/images/I/71kxa1-0mfL.jpg" alt="1984">
+            <div class="titulo">1984</div>
+            <div class="tema">Distopia</div>
+            <div class="preco">R$ 38,90</div>
+        </div>
+
+        <div class="card">
+            <img src="AdMdNv.jpg" alt="Admirável Mundo Novo">
+            <div class="titulo">Admirável Mundo Novo</div>
+            <div class="tema">Distopia</div>
+            <div class="preco">R$ 40,00</div>
+        </div>
+
+        <div class="card">
+            <img src="cinderelo.jpg" alt="Cinderela">
+            <div class="titulo">Cinderela</div>
+            <div class="tema">Infantil</div>
+            <div class="preco">R$ 20,00</div>
+        </div>
+
+        <div class="card">
+            <img src="shrek.jpg" alt="Shrek">
+            <div class="titulo">Shrek</div>
+            <div class="tema">Infantil</div>
+            <div class="preco">R$ 15,00</div>
+        </div>
+
+        <div class="card">
+            <img src="assisdovilao.jpg" alt="Assistente do vilão">
+            <div class="titulo">Assistente do vilão</div>
+            <div class="tema">Romantasia</div>
+            <div class="preco">R$ 50,90</div>
+        </div>
+
+        <div class="card">
+            <img src="4°asa.jpg" alt="Quarta asa">
+            <div class="titulo">Quarta asa</div>
+            <div class="tema">Romantasia</div>
+            <div class="preco">R$ 60,00</div>
+        </div>
+
+
+    </div>
+
+</body>
+</html>

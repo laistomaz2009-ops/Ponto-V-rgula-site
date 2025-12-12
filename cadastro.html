@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<title>Cadastro</title>
+
+<style>
+body{
+  margin:0;
+  min-height:100vh;
+  background: linear-gradient(135deg,
+    rgb(214,125,255),
+    rgb(170,90,220),
+    rgb(120,60,180)
+  );
+  font-family: Arial;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.caixa{
+  width:420px;
+  padding:30px;
+  background: rgba(255,255,255,0.25);
+  backdrop-filter: blur(10px);
+  border-radius:15px;
+  box-shadow:0 0 20px rgba(0,0,0,0.25);
+}
+
+.caixa h2{
+  text-align:center;
+  color:#4a176c;
+  margin-bottom:20px;
+}
+
+.caixa input,
+.caixa select{
+  width:100%;
+  padding:10px;
+  margin-bottom:10px;
+  border:none;
+  border-radius:6px;
+}
+
+.caixa button{
+  width:100%;
+  padding:12px;
+  background: rgb(214,125,255);
+  border:none;
+  border-radius:8px;
+  color:white;
+  font-weight:bold;
+  cursor:pointer;
+}
+
+.caixa button:hover{
+  background: rgb(180,90,220);
+}
+
+.link{
+  text-align:center;
+  margin-top:15px;
+}
+
+.link a{
+  color:#4a176c;
+  font-weight:bold;
+  text-decoration:none;
+}
+</style>
+</head>
+
+<body>
+
+<form class="caixa" action="paginainicial.html">
+  <h2>Criar conta</h2>
+
+  <input type="text" placeholder="Nome completo" required>
+  <input type="email" placeholder="E-mail" required>
+  <input type="password" placeholder="Senha" required>
+  <input type="password" placeholder="Confirmar senha" required>
+  <input type="date">
+
+  <select>
+    <option>Gênero literário favorito</option>
+    <option>Romance</option>
+    <option>Fantasia</option>
+    <option>Suspense</option>
+    <option>Clássicos</option>
+    <option>Ficção Científica</option>
+  </select>
+
+  <input type="text" placeholder="Autor favorito">
+  <input type="text" placeholder="Livro favorito">
+  <input type="text" placeholder="Usuário / Nick">
+
+  <button type="submit">Cadastrar</button>
+
+  <div class="link">
+    <p>Já tem conta? <a href="login.html">Faça login</a></p>
+  </div>
+</form>
+
+</body>
+</html>

@@ -1,0 +1,52 @@
+<html>
+<head>
+     <title> Clínica </title>
+</head>
+<style type="text/css">
+    body { background-color:rgb(255, 255, 255);
+        color:rgb(0, 0, 0);
+        } 
+ .imagem-full {
+  width: 40%;           
+  height: 55%;         
+  display: block;
+  margin: 20px auto;   
+  opacity: 0;
+  transform: translateY(-20px);
+  animation: surgir 1.2s ease forwards;
+}
+
+@keyframes surgir {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.botao-login {
+    display: inline-block;
+    padding: 12px 26px;
+    background-color: #7b2cbf; 
+    color: white;
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 8px;
+    transition: 0.3s;
+  }
+
+</style>
+
+  <body>
+    <p> Você chegou ao Ponto & Vírgula Vlog! O espaço onde a gente fala de livros como quem conversa com amigos: com humor, sinceridade e zero enrolação. </p>
+     <img src="cat.gif" class="imagem-full">
+    <br>
+    <p> Aqui tem indicações, promoções, surtos controlados (ou não), curiosidades, promoções e tudo o que deixa o mundo literário ainda mais incrível. Se você ama ler — ou quer começar — já pode entrar que a casa é sua! 😎📚</p>
+    <center>
+    <a href="login.html" class="botao-login">Entrar</a>
+    </center>
+  </body>
+</html>
+   
+

@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo de Livros</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 20px;
+            font-family: Arial, sans-serif;
+            background: #cfc2e7;
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 35px;
+            color: #803dad;
+        }
+
+        h2.categoria {
+            max-width: 1100px;
+            margin: 40px auto 15px auto;
+            color: #803dad;
+            font-size: 26px;
+            border-left: 6px solid #803dad;
+            padding-left: 10px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 25px;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        .card {
+            background: white;
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: scale(1.02);
+            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+        }
+
+        .card img {
+            width: 100%;
+            height: 340px;
+            object-fit: cover;
+            border-radius: 8px;
+            margin-bottom: 12px;
+        }
+
+        .card h3 {
+            margin: 0 0 8px 0;
+            font-size: 20px;
+        }
+
+        .tema {
+            font-size: 14px;
+            color: #803dad;
+            margin-bottom: 12px;
+        }
+
+        details {
+            background: #a55fb3;
+            padding: 10px;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        summary {
+            font-weight: bold;
+        }
+
+        details p {
+            margin-top: 10px;
+            line-height: 1.5;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1>📚 Catálogo Completo de Livros</h1>
+
+    <h2 class="categoria">Suspense</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <img src="agnt.jpg" alt="A Garota no Trem">
+            <h3>A Garota no Trem</h3>
+            <div class="tema">Tema: Suspense psicológico</div>
+             <div class="tema">Número de paginas: 378</div>
+              <div class="tema">Classificação indicativa: +16</div>
+            <details>
+                <summary>Resumo</summary>
+                <p>
+                    Rachel observa todos os dias um casal pela janela do trem, até que testemunha algo que pode mudar tudo.
+                </p>
+            </details>
+        </div>
+
+        <div class="card">
+            <img src="oilu.jpg" alt="O Iluminado">
+            <h3>O Iluminado</h3>
+            <div class="tema">Tema: Suspense / Terror</div>
+            <div class="tema">Número de paginas: 464</div>
+              <div class="tema">Classificação indicativa: +12</div>
+            <details>
+                <summary>Resumo</summary>
+                <p>
+                    Jack Torrance aceita trabalhar em um hotel isolado, onde forças misteriosas começam a afetar sua mente.
+                </p>
+            </details>
+        </div>
+
+    </div>
+
+    <h2 class="categoria">Romance</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <img src="domcas.jpg" alt="Dom Casmurro">
+            <h3>Dom Casmurro</h3>
+            <div class="tema">Tema: Romance psicológico</div>
+            <div class="tema">Número de paginas: 464</div>
+              <div class="tema">Classificação indicativa: +12</div>
+            <details>
+                <summary>Resumo</summary>
+                <p>
+                    Bentinho narra sua história com Capitu e levanta a famosa dúvida sobre uma possível traição.
+                </p>
+            </details>
+        </div>
+
+        <div class="card">
+            <img src="acédestrelas.jpg" alt="A Culpa é das Estrelas">
+            <h3>A Culpa é das Estrelas</h3>
+            <div class="tema">Tema: Romance dramático</div>
+            <div class="tema">Número de paginas: 288</div>
+              <div class="tema">Classificação indicativa: +14</div>
+            <details>
+                <summary>Resumo</summary>
+                <p>
+                    Hazel e Gus se apaixonam enquanto enfrentam doenças e desafios emocionais profundos.
+                </p>
+            </details>
+        </div>
+
+    </div>
+
+    <h2 class="categoria">Terror</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <img src="itcoisa.jpg" alt="It -- A Coisa">
+            <h3>It: A Coisa</h3>
+            <div class="tema">Tema: Terror sobrenatural</div>
+            <div class="tema">Número de paginas: 1104</div>
+              <div class="tema">Classificação indicativa: +16</div>
+            <details>
+                <summary>Resumo</summary>
+                <p>
+                    Um grupo de crianças enfrenta uma entidade maligna que assume a forma de um palhaço.
+                </p>
+            </details>
+        </div>
+
+        <div class="card">
+            <img src="dracula.jpg" alt="Drácula">
+            <h3>Drácula</h3>
+            <div class="tema">Tema: Terror / Gótico</div>
+            <div class="tema">Número de paginas: 336</div>
+              <div class="tema">Classificação indicativa: +12</div>
+            <details>
+                <summary>Resumo</summary>
+                <p>
+                    O clássico de Bram Stoker explora o embate entre humanos e o vampiro mais famoso do mundo.
+                </p>
+            </details>
+        </div>
+
+    </div>
+
+    <h2 class="categoria">Distopia</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <img src="https://m.media-amazon.com/images/I/71kxa1-0mfL.jpg" alt="1984">
+            <h3>1984</h3>
+            <div class="tema">Tema: Distopia política</div>
+            <div class="tema">Número de paginas: 408</div>
+              <div class="tema">Classificação indicativa: +14</div>
+            <details>
+                <summary>Resumo</summary>
+                <p>
+                    Winston luta contra um regime totalitário que controla tudo — até os pensamentos das pessoas.
+                </p>
+            </details>
+        </div>
+
+        <div class="card">
+            <img src="AdMdNv.jpg" alt="Admirável Mundo Novo">
+            <h3>Admirável Mundo Novo</h3>
+            <div class="tema">Tema: Distopia tecnológica</div>
+            <div class="tema">Número de paginas: 312</div>
+              <div class="tema">Classificação indicativa: +18</div>
+            <details>
+                <summary>Resumo</summary>
+                <p>
+                    Em uma sociedade onde todos são condicionados desde o nascimento, a liberdade é apenas uma ilusão.
+                </p>
+            </details>
+        </div>
+
+    </div>
+
+     <h2 class="categoria">Infantil</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <img src="cinderelo.jpg" alt="Cinderela">
+            <h3>Cinderela</h3>
+            <div class="tema">Tema: Infantil / Conto de Fadas</div>
+            <div class="tema">Número de paginas: 56</div>
+              <div class="tema">Classificação indicativa: L</div>
+            <details>
+                <summary>Resumo</summary>
+                <p>
+                   Cinderela é uma jovem de bom coração que, após a morte do pai, é forçada a viver como empregada por sua madrasta e meias-irmãs, que a humilham e maltratam.
+                </p>
+            </details>
+        </div>
+
+        <div class="card">
+            <img src="shrek.jpg" alt="Shrek">
+            <h3>Shrek</h3>
+            <div class="tema">Tema: Infantil / Conto de fadas</div>
+            <div class="tema">Número de paginas: 32</div>
+              <div class="tema">Classificação indicativa: L</div>
+            <details>
+                <summary>Resumo</summary>
+                <p>
+                   Shrek é um ogro feio que sai de casa para viajar pelo mundo e encontra o amor ao se casar com uma princesa ainda mais feia.
+                </p>
+            </details>
+        </div>
+
+    </div>
+
+     <h2 class="categoria">Romantasia</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <img src="assisdovilao.jpg" alt="Assistente do vilão">
+            <h3>Assistente do vilão</h3>
+            <div class="tema">Tema: Romantasia</div>
+            <div class="tema">Número de paginas: 512</div>
+              <div class="tema">Classificação indicativa: +12</div>
+            <details>
+                <summary>Resumo</summary>
+                <p>
+                    Evie Sage, desesperada por um emprego, aceita a posição de assistente pessoal do infame Vilão do reino para sustentar sua família.
+                </p>
+            </details>
+        </div>
+
+        <div class="card">
+            <img src="4°asa.jpg" alt="Quarta asa">
+            <h3>Quarta asa</h3>
+            <div class="tema">Tema: Romantasia</div>
+            <div class="tema">Número de paginas: 544</div>
+              <div class="tema">Classificação indicativa: +16</div>
+            <details>
+                <summary>Resumo</summary>
+                <p>
+                   Violet Sorrengail, forçada pela mãe, uma general, a se alistar na divisão de cavaleiros de dragões em uma escola militar de elite, mesmo sendo fisicamente frágil e preparada para ser uma escriba.
+                </p>
+            </details>
+        </div>
+
+    </div>
+
+</body>
+</html>
